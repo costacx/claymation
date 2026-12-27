@@ -6,6 +6,8 @@
 
 <p align="center"><a href="media/demo.mp4">Watch the full video with sound</a></p>
 
+<p align="center"><img src="media/storyboard.jpg" width="800" alt="Ten frames of the example video, from the sleeping website to the closing card"></p>
+
 ## Install
 
 ```bash
